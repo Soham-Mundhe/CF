@@ -1,0 +1,45 @@
+#include<iostream>
+#include<vector>
+#include <numeric>
+#include<set>
+#include <algorithm>
+#include <cctype>
+#include <iomanip>
+#include <queue>
+#include <unordered_map>
+#include <climits>
+#include <unordered_set>
+#include <ctype.h>
+#include <cmath>
+using namespace std;
+
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(nullptr);
+
+    int t;cin>>t;
+
+    while(t--){
+        long long x,n;cin>>x>>n;
+
+        if(x % 2 == 0){
+            if(n % 4 == 0) cout<<x<<endl;
+            else if(n % 4 == 1) cout<<x - n<<endl;
+            else if(n % 4 == 2) cout<<x + 1<<endl;
+            else cout<<x + n + 1<<endl;
+        }else{
+            if(n % 4 == 0) cout<<x<<endl;
+            else if(n % 4 == 1) cout<<x + n<<endl;
+            else if(n % 4 == 2) cout<<x - 1<<endl;
+            else cout<<x - n - 1<<endl;
+        }
+        
+    }
+    
+    
+    return 0;
+}
+
+
+
+   
